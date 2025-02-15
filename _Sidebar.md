@@ -2,6 +2,8 @@
 ***
 * Periodic Table (Main Table)
 * Element info pages
+* Favorite bar in elements page
+* Unit settings
 * Isotope Table
 * Dictionary
 * pH-indicators
