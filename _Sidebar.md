@@ -25,3 +25,4 @@
 * Page for sources information
 * Update to Table Page (most used section)
 * PRO Version outside Google Play
+* Solid-Water distribution coefficient (Kd)
