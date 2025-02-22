@@ -21,8 +21,9 @@
 
 ***
 
-* Table of Geological Data
+* Table of Geological Data **(Next Release)**
 * Page for sources information
-* Update to Table Page (most used section)
+* Update to Table Page **(Next Release)**
 * PRO Version outside Google Play
 * Solid-Water distribution coefficient (Kd)
+* Molar Weight Calculator
