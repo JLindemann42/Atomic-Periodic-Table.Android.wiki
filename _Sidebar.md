@@ -21,6 +21,7 @@
 
 ***
 
+* Calculator for molar weight **(Next Release)**
 * Table of Geological Data **(Next Release)**
 * Page for sources information
 * Update to Table Page **(Next Release)**
