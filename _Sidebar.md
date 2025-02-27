@@ -18,12 +18,12 @@
 * Calculator for molar weight
 * Table of Geological Data
 * Page for sources information
+* Calculator for molar weight
+* Table of Geological Data
+* Page for sources information
 
 
 ### Work in progress
 ***
-* Calculator for molar weight **(Next Release)**
-* Table of Geological Data **(Next Release)**
-* Page for sources information **(Next Release)**
 * PRO Version outside Google Play
 * Solid-Water distribution coefficient (Kd)
