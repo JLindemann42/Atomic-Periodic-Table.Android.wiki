@@ -27,3 +27,4 @@
 ***
 * PRO Version outside Google Play
 * Solid-Water distribution coefficient (Kd)
+* Memory "flash-cards" to learn information about elements
