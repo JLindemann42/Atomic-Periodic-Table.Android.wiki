@@ -15,15 +15,15 @@
 * Table of Nuclide (PRO)
 * Table of Constants (PRO)
 * Dynamic Material You
+* Calculator for molar weight
+* Table of Geological Data
+* Page for sources information
 
 
 ### Work in progress
-
 ***
-
 * Calculator for molar weight **(Next Release)**
 * Table of Geological Data **(Next Release)**
 * Page for sources information **(Next Release)**
-* Update to Table Page **(Next Release)**
 * PRO Version outside Google Play
 * Solid-Water distribution coefficient (Kd)
