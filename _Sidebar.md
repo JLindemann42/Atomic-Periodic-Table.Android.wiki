@@ -26,5 +26,13 @@
 ### Work in progress
 ***
 * PRO Version outside Google Play
+* Sources Page
 * Solid-Water distribution coefficient (Kd)
 * Memory "flash-cards" to learn information about elements
+* Chemical Reaction Balancing
+* Emission Spectrum Table
+* Neutron cross sections
+* Prevalence of elements
+* Electron affinity
+* CAS Numbers
+* Visualization of temperatures
