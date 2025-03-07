@@ -36,3 +36,5 @@
 * Electron affinity
 * CAS Numbers
 * Visualization of temperatures
+* Sort Table List
+* Sort Properties in Element Info
