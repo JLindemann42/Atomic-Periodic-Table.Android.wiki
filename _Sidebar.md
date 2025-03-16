@@ -30,7 +30,7 @@
 * Solid-Water distribution coefficient (Kd)
 * Memory "flash-cards" to learn information about elements
 * Chemical Reaction Balancing
-* Emission Spectrum Table
+* Emission Spectrum Table (NEXT RELEASE)
 * Neutron cross sections
 * Prevalence of elements
 * Electron affinity
@@ -38,3 +38,5 @@
 * Visualization of temperatures
 * Sort Table List
 * Sort Properties in Element Info
+* Profile Page
+* Achievements for using the app
