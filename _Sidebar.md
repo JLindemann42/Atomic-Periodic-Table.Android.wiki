@@ -29,14 +29,15 @@
 * Sources Page
 * Solid-Water distribution coefficient (Kd)
 * Memory "flash-cards" to learn information about elements
-* Chemical Reaction Balancing
+* Chemical Reaction Balancing (WORK IN PROGRESS)
 * Emission Spectrum Table (NEXT RELEASE)
 * Neutron cross sections
 * Prevalence of elements
 * Electron affinity
-* CAS Numbers
+* CAS Numbers (NEXT RELEASE)
+* EG Numbers (NEXT RELEASE)
 * Visualization of temperatures
 * Sort Table List
 * Sort Properties in Element Info
-* Profile Page
-* Achievements for using the app
+* Profile Page (NEXT RELEASE)
+* Achievements for using the app (NEXT RELEASE)
