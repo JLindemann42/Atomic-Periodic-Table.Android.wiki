@@ -21,23 +21,24 @@
 * Calculator for molar weight
 * Table of Geological Data
 * Page for sources information
+* Emission Spectrum Table (NEXT RELEASE)
+* CAS Numbers (NEXT RELEASE)
+* EG Numbers (NEXT RELEASE)
+* Achievements for using the app (NEXT RELEASE)
+* Profile Page (NEXT RELEASE)
 
 
 ### Work in progress
 ***
 * PRO Version outside Google Play
+* Predictive back gesture (show previous activity)
 * Sources Page
 * Solid-Water distribution coefficient (Kd)
 * Memory "flash-cards" to learn information about elements
 * Chemical Reaction Balancing (WORK IN PROGRESS)
-* Emission Spectrum Table (NEXT RELEASE)
 * Neutron cross sections
 * Prevalence of elements
 * Electron affinity
-* CAS Numbers (NEXT RELEASE)
-* EG Numbers (NEXT RELEASE)
 * Visualization of temperatures
 * Sort Table List
 * Sort Properties in Element Info
-* Profile Page (NEXT RELEASE)
-* Achievements for using the app (NEXT RELEASE)
