@@ -6,3 +6,4 @@ This error is caused when customTab fails to launch. Could be caused by issues w
 This error is caused when getDirSize fails. As code changes have added ability to nullify this task, error should not occur.
 
 ## 21000 Error Codes:
+Error Codes starting with 21 are related to issues with loading element information or retrieving json files.
