@@ -5,4 +5,4 @@ This error is caused when customTab fails to launch. Could be caused by issues w
 ### 11002
 This error is caused when getDirSize fails. As code changes have added ability to nullify this task, error should not occur.
 
-##21 Error Codes:
+## 21000 Error Codes:
