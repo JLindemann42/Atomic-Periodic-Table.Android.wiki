@@ -1,6 +1,6 @@
 # InfoExtension Abstract Class
 
-The `InfoExtension` class is an abstract base class for activities in the [jlindemann/science](https://github.com/jlindemann42/science) Android app that display detailed information about chemical elements. It handles data loading, UI population, note management, achievements, statistics, and more.
+The `InfoExtension` class is an abstract base class handles data loading, UI population, note management, achievements, statistics, and more for the element details page.
 
 ---
 
