@@ -21,11 +21,14 @@
 * Calculator for molar weight
 * Table of Geological Data
 * Page for sources information
-* Emission Spectrum Table (NEXT RELEASE)
-* CAS Numbers (NEXT RELEASE)
-* EG Numbers (NEXT RELEASE)
-* Achievements for using the app (NEXT RELEASE)
-* Profile Page (NEXT RELEASE)
+* Emission Spectrum Table
+* CAS Numbers
+* EG Numbers
+* Achievements for using the app
+* Profile Page (EARLY VERSION)
+* Flashcards (4.0.0)
+* Unit Converter (4.0.0)
+* Crystal Structure (4.0.0)
 
 
 ### Work in progress
@@ -34,7 +37,6 @@
 * Predictive back gesture (show previous activity)
 * Sources Page
 * Solid-Water distribution coefficient (Kd)
-* Memory "flash-cards" to learn information about elements
 * Chemical Reaction Balancing (WORK IN PROGRESS)
 * Neutron cross sections
 * Prevalence of elements
