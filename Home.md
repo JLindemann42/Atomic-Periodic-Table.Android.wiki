@@ -45,11 +45,7 @@ _Requirements:_
 
 ## 📚 Documentation
 
-- [Element Data Reference](./Element-Data)
-- [App Architecture](./Architecture)
-- [Contribution Guidelines](./Contributing)
-- [FAQ](./FAQ)
-
+- COMING SOON
 ---
 
 ## 🤝 Contributing
