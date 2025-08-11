@@ -45,7 +45,7 @@ _Requirements:_
 
 ## 📚 Documentation
 
-- COMING SOON
+- ElementInfoActivity: [Details](https://github.com/JLindemann42/Atomic-Periodic-Table.Android/wiki/Element-Info-Activity)
 ---
 
 ## 🤝 Contributing
